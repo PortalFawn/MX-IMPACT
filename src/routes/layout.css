@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+@plugin "daisyui";
+
+@plugin "daisyui/theme" { /* All text is 50 */
+  name: "MX-IMPACT";
+  default: true;
+  prefersdark: false;
+  color-scheme: "dark";
+  --color-base-100: oklch(0% 0 0); /* black */
+  --color-base-200: oklch(20% 0 0); /* neutral-950 */
+  --color-base-300: oklch(26% 0 0); /* neutral-800 */
+  --color-base-content: oklch(100% 0 0); 
+  --color-primary: oklch(51% 0.253 323.949); /* fuchsia-700 */
+  --color-primary-content: oklch(97% 0.017 320.058); 
+  --color-secondary: oklch(59% 0.249 0.584); /* pink-600 */
+  --color-secondary-content: oklch(97% 0.014 343.198);
+  --color-accent: oklch(54% 0.245 262.881); /* blue-600 */
+  --color-accent-content: oklch(97% 0.014 254.604);
+  --color-neutral: oklch(43% 0 0); /* neutral-600 */
+  --color-neutral-content: oklch(98% 0 0);
+  --color-info: oklch(57% 0.245 27.325); /* red-600 */
+  --color-info-content: oklch(97% 0.013 17.38);
+  --color-success: oklch(72% 0.219 149.579); /* green-500 */
+  --color-success-content: oklch(98% 0.018 155.826);
+  --color-warning: oklch(66% 0.179 58.318); /* amber-600 */
+  --color-warning-content: oklch(98% 0.022 95.277);
+  --color-error: oklch(57% 0.245 27.325); /* red-600 */
+  --color-error-content: oklch(97% 0.013 17.38);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1.5px;
+  --depth: 0;
+  --noise: 0;
+};
