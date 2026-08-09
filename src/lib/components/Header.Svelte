@@ -1,5 +1,8 @@
 <script>
 	import { Menu } from "@lucide/svelte";
+
+    import Logo from '$lib/assets/MX-IMPACT-CROPPED.webp';
+
     const links = [{
         'text':'Meet The Team',
         'href':'/meet-the-team'
@@ -22,7 +25,7 @@
                 </label>
             </div>
             <div class="mx-2 flex-1 px-2">
-                <a href="/"><img src='src/lib/assets/MX-IMPACT-CROPPED.webp' alt="Home Logo"></a>
+                <a href="/"><img src={Logo} alt="Home Logo"></a>
             </div>
             <div class="hidden flex-none md:block">
             <ul class="menu menu-horizontal">
