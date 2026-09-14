@@ -10,13 +10,16 @@
    *   border: 'dashed'|'dotted' }} FleetCar
    */
 
+  import Eunice from '$lib/assets/Fleet/Eunice.webp';
+  import Lightning from '$lib/assets/Fleet/Lightning.webp';
+
   /** @type {FleetCar[]} */
   const fleet = [
     {
       id: 'lightning',
       tone: 'red',
       name: 'Lightning',
-      photo: '/fleet/lightning.jpg',
+      photo: Lightning,
       border: 'dashed',
       stats: [
         { label: 'Rear Wheel Drive', value: '', icon: Car },
@@ -35,7 +38,7 @@
       id: 'eunice',
       tone: 'blue',
       name: 'Eunice',
-      photo: '/fleet/eunice.jpg',
+      photo: Eunice,
       border: 'dotted',
       stats: [
         { label: 'Rear Wheel Drive', value: '', icon: Car },
@@ -56,8 +59,8 @@
   // pattern in TeamSection.svelte. Both the color and the outline-style are
   // data-driven per car, so a third car is a data change, not a CSS change.
   const toneClasses = {
-    red: { text: 'text-raceRed', outline: 'outline-raceRed', border: 'border-raceRed' },
-    blue: { text: 'text-raceBlue', outline: 'outline-raceBlue', border: 'border-raceBlue' }
+    red: { text: 'text-race-red', outline: 'outline-race-red', border: 'border-race-red' },
+    blue: { text: 'text-race-blue', outline: 'outline-race-blue', border: 'border-race-blue' }
   };
   const borderStyleClasses = {
     dashed: 'outline-dashed',
@@ -75,7 +78,8 @@
     <header class="text-center mb-8">
       <span class="block font-display font-medium tracking-[0.15em] text-sm">Meet Our</span>
       <h2 class="font-display font-bold uppercase text-[clamp(2.5rem,7vw,4rem)] leading-none mt-1 m-0">Fleet</h2>
-
+      <div class="w-32 h-1 mx-auto mt-5 bg-gradient-to-r from-transparent via-race-red to-transparent"></div>
+      
       <div
         class="w-64 h-1 mx-auto mt-4 mb-5
           [background-image:repeating-linear-gradient(-20deg,theme(colors.raceRed)_0_10px,transparent_10px_14px)]"

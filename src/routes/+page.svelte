@@ -1,4 +1,7 @@
 <script>
+
+import ServicesSection from "$lib/components/ServicesSection.svelte";
+
 </script>
 
 
@@ -7,10 +10,9 @@
         <div class="hero-overlay"></div>
         <div class="hero-content primary-content text-center">
             <div class="max-w-md">
-            <h1 class="mb-5 text-5xl font-bold">MX-Impact</h1>
+            <h1 class="mb-5 text-5xl font-bold" >MX-Impact</h1>
             <p class="mb-5">
-                Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda excepturi exercitationem
-                quasi. In deleniti eaque aut repudiandae et a id nisi.
+                Specialising in Cars themed events and supprise visits!
             </p>
             </div>
         </div>
@@ -18,21 +20,31 @@
 
     <div class="hero min-h-90 md:min-h-screen">
         <div class="hero-content text-center">
-            <div class="max-w-md">
+            <div class="max-w-lg">
                 <h1 class="mb-5 text-3xl font-bold">Who Are We?</h1>
-                <p class="mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium ullam harum repellat, voluptas odio adipisci quas omnis quidem ab. Magni eveniet fugiat quos quasi fugit iusto, dicta sint cum incidunt.</p>
+                <p class="mb-5 p-2 bg-plate text-asphalt">Here at MX-Impact we pride ourselves in providing unique experiences
+and Prom vehicles you are garunteed to stand out in!
+<br>
+We are based on the south coast in Hampshire and can travel to
+neighbouring counties too! We currently have 2 vehicles available to
+hire with our most well known being “Lightning” our Mk2 MX5.
+<br>
+Continue browsing our site and social media to find out more and see
+what our past clients think! </p>
                 <a class="btn btn-primary" href='/meet-the-team'>Meet our Team</a>
             </div>
         </div>
     </div>
 
-    <div class="hero min-h-90 md:min-h-screen">
+    <ServicesSection />
+
+    <!-- <div class="hero min-h-90 md:min-h-screen">
         <div class="hero-content text-center">
             <div class="max-w-md">
                 <h1>Our Services</h1>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <div class="hero min-h-90 md:min-h-screen">
         <div class="hero-content text-center">
